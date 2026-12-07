@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#173d35">
+<title>Little Escape to Bogor — Invitation</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--forest:#173d35;--moss:#6d8063;--cream:#f7f3e9;--gold:#d7b879;--ink:#20332d;--muted:#718078}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}
+.hero{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:56px 22px;position:relative;overflow:hidden;color:#fff;background:linear-gradient(180deg,rgba(12,39,33,.42),rgba(12,39,33,.86)),url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.22);border-radius:50%;width:420px;height:420px}
+.hero:before{top:-240px;left:-180px}.hero:after{bottom:-300px;right:-130px;width:560px;height:560px}
+.hero-inner{position:relative;z-index:1;max-width:720px}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:11px;color:#e8d6ae;font-weight:700}
+.hero h1{font:600 clamp(48px,10vw,92px)/.98 'Playfair Display',serif;margin:22px 0 18px}
+.hero p{font-size:15px;letter-spacing:.08em;color:#f4eee2}
+.hero .date{display:inline-block;border:1px solid rgba(255,255,255,.55);padding:11px 20px;border-radius:99px;margin-top:24px;font-size:12px;letter-spacing:.13em}
+.scroll{margin-top:50px;font-size:11px;letter-spacing:.2em;color:#e8d6ae}
+main{max-width:900px;margin:auto;padding:64px 20px 80px}
+.intro{text-align:center;max-width:620px;margin:0 auto 48px}
+.kicker{color:var(--moss);font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:10px}
+h2{font:600 clamp(30px,6vw,43px) 'Playfair Display',serif;color:var(--forest);margin:12px 0}
+.intro p{color:var(--muted);line-height:1.8;font-size:14px}
+.day{margin:42px 0}
+.day-head{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.day-number{background:var(--forest);color:#fff;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:600 19px 'Playfair Display',serif;flex:none}
+.day-head h3{font:600 25px 'Playfair Display',serif;color:var(--forest);margin:0}
+.day-head small{display:block;color:var(--moss);font-size:10px;letter-spacing:.15em;text-transform:uppercase;margin-top:4px}
+.timeline{border-left:1px solid #c9d0c4;margin-left:21px;padding-left:25px}
+.event{position:relative;padding:0 0 25px 0;display:grid;grid-template-columns:105px 1fr;gap:12px}
+.event:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--gold);left:-30px;top:5px;box-shadow:0 0 0 4px var(--cream)}
+.time{font-size:11px;font-weight:700;color:var(--moss);letter-spacing:.04em;padding-top:3px}
+.event h4{margin:0 0 5px;font-size:14px;color:var(--forest)}
+.event p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}
+.tag{display:inline-block;margin-top:8px;padding:5px 9px;border-radius:99px;background:#e9e8dc;color:#64715d;font-size:10px}
+.note{background:#e9e8dc;border-radius:18px;padding:22px 24px;margin:34px 0;text-align:center}
+.note strong{font:600 20px 'Playfair Display',serif;color:var(--forest)}
+.note p{font-size:12px;line-height:1.7;color:#657168;margin:8px 0 0}
+.footer{text-align:center;background:var(--forest);color:#f7f3e9;padding:52px 20px}
+.footer .heart{font-size:24px;color:var(--gold)}
+.footer h2{color:#fff;font-size:32px}
+.footer p{color:#d9e0d7;font-size:12px;line-height:1.8}
+.btn{display:inline-block;margin-top:15px;padding:12px 20px;border-radius:99px;background:var(--gold);color:#233b32;text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.08em}
+@media(max-width:560px){.event{grid-template-columns:82px 1fr;gap:8px}.timeline{padding-left:20px}.event:before{left:-25px}.day-head h3{font-size:22px}main{padding-top:48px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">A little getaway • A new year memory</div>
+    <h1>Little Escape<br>to Bogor</h1>
+    <p>Two days, one little adventure, countless memories.</p>
+    <div class="date">31 DECEMBER 2026 — 01 JANUARY 2027</div>
+    <div class="scroll">SCROLL TO EXPLORE ↓</div>
+  </div>
+</header>
+<main>
+  <section class="intro">
+    <div class="kicker">Our little itinerary</div>
+    <h2>Waktunya kabur sebentar.</h2>
+    <p>Dua hari untuk menikmati udara sejuk, menjelajah tempat baru, makan enak, dan tentu saja menghabiskan waktu bersama. Tidak perlu buru-buru—yang penting kita menikmati perjalanannya.</p>
+  </section>
+
+  <section class="day">
+    <div class="day-head"><div class="day-number">01</div><div><h3>Explore & Chill</h3><small>Kamis, 31 Desember 2026</small></div></div>
+    <div class="timeline">
+      <article class="event"><div class="time">06.00 – 10.00</div><div><h4>Road trip to Bogor</h4><p>Perjalanan motor menuju Agrowisata Gunung Mas.</p><span class="tag">🏍️ Motoran</span></div></article>
+      <article class="event"><div class="time">10.00 – 12.00</div><div><h4>Agrowisata Gunung Mas</h4><p>Foto-foto di jembatan kayu dan photobooth.</p><span class="tag">📸 Explore & capture</span></div></article>
+      <article class="event"><div class="time">12.00 – 13.00</div><div><h4>Ishoma</h4><p>Sholat Dzuhur dan makan siang.</p></div></article>
+      <article class="event"><div class="time">13.00 – 15.00</div><div><h4>Adventure time</h4><p>Offroad dengan ATV dan eksplorasi menggunakan sepeda listrik.</p><span class="tag">⛰️ ATV + e-bike</span></div></article>
+      <article class="event"><div class="time">15.00 – 15.30</div><div><h4>Recharge moment</h4><p>Sholat Ashar, lalu lanjut nge-chill.</p></div></article>
+      <article class="event"><div class="time">15.30 – 16.00</div><div><h4>Menuju hotel</h4><p>Perjalanan dan bersiap untuk check-in.</p></div></article>
+      <article class="event"><div class="time">16.00 – 19.00</div><div><h4>Check-in & rest</h4><p>Istirahat, sholat Maghrib dan Isya.</p><span class="tag">🛏️ Slow down</span></div></article>
+      <article class="event"><div class="time">19.00 – 19.15</div><div><h4>Menuju Daturan Nature Space</h4><p>Perjalanan singkat menuju tempat makan malam.</p></div></article>
+      <article class="event"><div class="time">19.15 – 21.00</div><div><h4>Dinner, grill & coffee</h4><p>Makan malam, grill, dan ngopi santai.</p><span class="tag">☕ Dinner date</span></div></article>
+      <article class="event"><div class="time">21.00 – 21.15</div><div><h4>Back to hotel</h4><p>Perjalanan kembali ke hotel.</p></div></article>
+      <article class="event"><div class="time">21.15 – 05.00</div><div><h4>Late night free time</h4><p>Waktunya santai dan nonton Hirotada Radifan.</p><span class="tag">🌙 No rush tonight</span></div></article>
+    </div>
+  </section>
+
+  <section class="day">
+    <div class="day-head"><div class="day-number">02</div><div><h3>New Year, New Memories</h3><small>Jumat, 1 Januari 2027</small></div></div>
+    <div class="timeline">
+      <article class="event"><div class="time">05.00 – 05.15</div><div><h4>Sholat Subuh</h4><p>Inas bangunin Kong. Jangan pura-pura nggak dengar! 😄</p></div></article>
+      <article class="event"><div class="time">05.15 – 09.00</div><div><h4>Breakfast & morning coffee</h4><p>Sarapan di sekitar hotel, menikmati pagi yang lebih tenang.</p><span class="tag">☕ Morning date</span></div></article>
+      <article class="event"><div class="time">09.00 – 11.00</div><div><h4>Free time</h4><p>Mau bobo lagi juga boleh. Ini waktunya istirahat.</p></div></article>
+      <article class="event"><div class="time">11.00 – 11.30</div><div><h4>Prepare for check-out</h4><p>Beres-beres dan bersiap meninggalkan hotel.</p></div></article>
+      <article class="event"><div class="time">11.30 – 11.45</div><div><h4>Menuju Masjid At-Ta'awun</h4><p>Masya Allah, tabarakallah!</p></div></article>
+      <article class="event"><div class="time">11.45 – 12.30</div><div><h4>Sholat Jumat</h4><p>Kong wajib!!</p><span class="tag">🕌 A moment to pause</span></div></article>
+      <article class="event"><div class="time">12.30 – 13.00</div><div><h4>Menuju Secret Garden</h4><p>Melanjutkan perjalanan untuk makan siang.</p></div></article>
+      <article class="event"><div class="time">13.00 – 15.30</div><div><h4>Lunch & quality time</h4><p>Makan siang dan nongkrong. Obrolannya harus dipuas-puasin!</p><span class="tag">🌿 Take it slow</span></div></article>
+      <article class="event"><div class="time">15.30 – 16.00</div><div><h4>Sholat Ashar</h4><p>Masya Allah, tabarakallah!</p></div></article>
+      <article class="event"><div class="time">16.00 – selesai</div><div><h4>Time to go home</h4><p>Pulang dengan cerita dan kenangan baru.</p><span class="tag">🏍️ See you on the next trip</span></div></article>
+    </div>
+  </section>
+
+  <div class="note"><strong>Little reminder ✨</strong><p>Pastikan baterai HP penuh, bawa jaket, siapkan perlengkapan pribadi, dan jangan lupa abadikan momen. Jadwal bisa menyesuaikan kondisi perjalanan—enjoy every little moment!</p></div>
+</main>
+<footer class="footer">
+  <div class="heart">♥</div>
+  <h2>Let's make it memorable.</h2>
+  <p>31.12.2026 — 01.01.2027<br>Bogor, here we come.</p>
+  <a class="btn" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">BACK TO TOP ↑</a>
+</footer>
+</body>
+</html>
